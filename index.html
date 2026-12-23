@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="EOSYSTECH brinda servicios de electrónica industrial, automatización, soporte informático y redes.">
+  <title>EOSYSTECH | Electrónica Industrial y Soporte TI</title>
+
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    :root {
+      --azul: #123b5d;
+      --azul-oscuro: #0b2941;
+      --verde: #16a085;
+      --fondo: #f4f7f9;
+      --texto: #263746;
+      --blanco: #fff;
+    }
+
+    * { box-sizing: border-box; scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: var(--texto);
+      line-height: 1.65;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: var(--azul-oscuro);
+      color: var(--blanco);
+      padding: 14px 7%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    .logo {
+      color: white;
+      text-decoration: none;
+      font-size: 1.35rem;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover { color: #73e0c5; }
+
+    .hero {
+      padding: 80px 7%;
+      color: white;
+      background: linear-gradient(120deg, #123b5d, #167c80);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 40px;
+    }
+
+    .hero-copy { max-width: 720px; }
+
+    .hero h1 {
+      font-size: clamp(2.2rem, 5vw, 3.6rem);
+      line-height: 1.12;
+      margin: 0 0 16px;
+    }
+
+    .hero h2 {
+      font-size: clamp(1.15rem, 2.5vw, 1.6rem);
+      font-weight: normal;
+      margin: 0 0 12px;
+    }
+
+    .hero p { font-size: 1.1rem; }
+
+    .hero-icon {
+      color: #b9f3e6;
+      font-size: clamp(7rem, 16vw, 12rem);
+      min-width: 200px;
+      text-align: center;
+    }
+
+    .button {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 12px 20px;
+      background: var(--verde);
+      color: white;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .button:hover { background: #117a65; }
+
+    section { padding: 60px 7%; }
+
+    section h2 {
+      color: var(--azul);
+      text-align: center;
+      margin: 0 0 30px;
+      font-size: 2rem;
+    }
+
+    .intro {
+      max-width: 950px;
+      margin: auto;
+      text-align: center;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+    }
+
+    .service-card {
+      background: var(--fondo);
+      border-radius: 10px;
+      padding: 28px;
+      border-top: 4px solid var(--verde);
+    }
+
+    .service-card > i {
+      display: block;
+      color: var(--verde);
+      font-size: 2.6rem;
+      text-align: center;
+      margin-bottom: 14px;
+    }
+
+    .service-card h3 {
+      color: var(--azul);
+      text-align: center;
+    }
+
+    .service-card ul,
+    .benefit-list {
+      padding-left: 21px;
+    }
+
+    .service-card li,
+    .benefit-list li { margin-bottom: 12px; }
+
+    .benefits { background: var(--fondo); }
+
+    .benefit-list {
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .process {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 18px;
+    }
+
+    .process-step {
+      text-align: center;
+      padding: 22px;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 3px 12px #123b5d12;
+    }
+
+    .process-step i {
+      color: var(--verde);
+      font-size: 2.2rem;
+    }
+
+    .process-step h3 { color: var(--azul); }
+
+    .contact-cta {
+      text-align: center;
+      color: white;
+      background: var(--azul);
+    }
+
+    .contact-cta h2 { color: white; }
+
+    footer {
+      padding: 20px;
+      text-align: center;
+      color: white;
+      background: var(--azul-oscuro);
+    }
+
+    @media (max-width: 700px) {
+      header { justify-content: center; }
+      nav { justify-content: center; }
+      .hero { flex-direction: column; text-align: center; }
+      .hero-icon { min-width: auto; }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <a class="logo" href="index.html">EOSYSTECH</a>
+
+    <nav aria-label="Menú principal">
+      <a href="index.html">Inicio</a>
+      <a href="#nosotros">Quiénes somos</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#ventajas">Ventajas</a>
+      <a href="#proceso">Proceso</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <h1>EOSYSTECH</h1>
+        <h2>Consultoría Técnica Especializada en Electrónica Industrial y Soporte Informático</h2>
+        <p>Continuidad operativa y eficiencia tecnológica para tu empresa.</p>
+        <a class="button" href="contacto.html">Solicitar evaluación técnica</a>
+      </div>
+
+      <div class="hero-icon" aria-hidden="true">
+        <i class="fa-solid fa-gears"></i>
+      </div>
+    </section>
+
+    <section id="nosotros">
+      <h2>¿Quiénes Somos?</h2>
+      <div class="intro">
+        <p>
+          En EOSYSTECH brindamos soluciones técnicas integrales que unen el mundo
+          de la automatización industrial con la infraestructura informática.
+          Nos especializamos en diagnosticar, reparar y optimizar tanto la
+          maquinaria de planta como los sistemas de cómputo y redes de oficina,
+          procurando que tu negocio opere sin paradas imprevistas.
+        </p>
+      </div>
+    </section>
+
+    <section id="servicios">
+      <h2>Nuestros Servicios</h2>
+
+      <div class="services-grid">
+        <article class="service-card">
+          <i class="fa-solid fa-industry" aria-hidden="true"></i>
+          <h3>Electrónica Industrial y Automatización</h3>
+          <p>Mantenemos tus equipos de producción funcionando al máximo rendimiento:</p>
+          <ul>
+            <li><strong>Reparación a nivel componente:</strong> diagnóstico y solución de fallas en tarjetas electrónicas industriales, fuentes conmutadas, variadores de frecuencia (VFD), arrancadores suaves y PLC.</li>
+            <li><strong>Mantenimiento de tableros de control:</strong> revisión preventiva, limpieza técnica, ajuste de conexiones y reemplazo de componentes desgastados.</li>
+            <li><strong>Instrumentación y control:</strong> calibración e integración de sensores, actuadores y sistemas de monitoreo industrial.</li>
+          </ul>
+        </article>
+
+        <article class="service-card">
+          <i class="fa-solid fa-network-wired" aria-hidden="true"></i>
+          <h3>Soporte Informático (TI) y Redes</h3>
+          <p>Aseguramos la estabilidad y seguridad de tus herramientas digitales:</p>
+          <ul>
+            <li><strong>Soporte técnico integral:</strong> mantenimiento preventivo y correctivo de computadoras, laptops, servidores y periféricos empresariales.</li>
+            <li><strong>Redes y conectividad:</strong> diseño, cableado estructurado, configuración de routers, switches y enlace entre redes de oficina (IT) y planta (OT).</li>
+            <li><strong>Seguridad y respaldo:</strong> copias de seguridad, protección contra pérdida de datos y asistencia técnica remota o presencial.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="benefits" id="ventajas">
+      <h2>¿Por Qué Elegir EOSYSTECH?</h2>
+      <ul class="benefit-list">
+        <li><strong>Un solo aliado técnico:</strong> resolvemos fallas en planta industrial y problemas informáticos, ahorrándote tiempo de gestión con múltiples proveedores.</li>
+        <li><strong>Diagnóstico preciso:</strong> identificamos la raíz del problema para ofrecer reparaciones duraderas y evitar gastos innecesarios en reemplazos completos.</li>
+        <li><strong>Atención ágil:</strong> entendemos que cada minuto de parada cuesta dinero; priorizamos la rapidez y eficacia en cada intervención.</li>
+        <li><strong>Planes a medida:</strong> ofrecemos atención por evento, emergencias o contratos de mantenimiento preventivo adaptados al tamaño de tu empresa.</li>
+      </ul>
+    </section>
+
+    <section id="proceso">
+      <h2>Nuestro Proceso de Trabajo</h2>
+      <div class="process">
+        <article class="process-step">
+          <i class="fa-solid fa-magnifying-glass-chart" aria-hidden="true"></i>
+          <h3>1. Evaluación y Diagnóstico</h3>
+          <p>Inspeccionamos el equipo o la infraestructura para detectar la falla exacta.</p>
+        </article>
+
+        <article class="process-step">
+          <i class="fa-solid fa-file-invoice-dollar" aria-hidden="true"></i>
+          <h3>2. Propuesta Clara</h3>
+          <p>Presentamos un informe técnico con presupuesto y tiempos antes de intervenir.</p>
+        </article>
+
+        <article class="process-step">
+          <i class="fa-solid fa-screwdriver-wrench" aria-hidden="true"></i>
+          <h3>3. Ejecución y Pruebas</h3>
+          <p>Realizamos el trabajo y verificamos el funcionamiento bajo condiciones reales.</p>
+        </article>
+
+        <article class="process-step">
+          <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
+          <h3>4. Garantía y Seguimiento</h3>
+          <p>Respaldamos el servicio con garantía técnica y recomendaciones preventivas.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact-cta">
+      <h2>¿Tienes un equipo detenido?</h2>
+      <p>¿Necesitas optimizar tu infraestructura tecnológica? Solicita una evaluación técnica hoy mismo.</p>
+      <a class="button" href="contacto.html">Ir a contacto</a>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 EOSYSTECH — Todos los derechos reservados.
+  </footer>
+</body>
+</html>
