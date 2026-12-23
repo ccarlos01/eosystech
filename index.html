@@ -19,7 +19,10 @@
       --blanco: #fff;
     }
 
-    * { box-sizing: border-box; scroll-behavior: smooth; }
+    * {
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
 
     body {
       margin: 0;
@@ -33,8 +36,7 @@
       top: 0;
       z-index: 10;
       background: var(--azul-oscuro);
-      color: var(--blanco);
-      padding: 14px 7%;
+      padding: 10px 7%;
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -42,11 +44,17 @@
     }
 
     .logo {
-      color: white;
+      display: inline-flex;
+      align-items: center;
       text-decoration: none;
-      font-size: 1.35rem;
-      font-weight: bold;
-      letter-spacing: 1px;
+    }
+
+    .logo img {
+      display: block;
+      width: 180px;
+      height: auto;
+      max-height: 55px;
+      object-fit: contain;
     }
 
     nav {
@@ -56,12 +64,14 @@
     }
 
     nav a {
-      color: white;
+      color: var(--blanco);
       text-decoration: none;
       font-weight: bold;
     }
 
-    nav a:hover { color: #73e0c5; }
+    nav a:hover {
+      color: #73e0c5;
+    }
 
     .hero {
       padding: 80px 7%;
@@ -73,7 +83,9 @@
       gap: 40px;
     }
 
-    .hero-copy { max-width: 720px; }
+    .hero-copy {
+      max-width: 720px;
+    }
 
     .hero h1 {
       font-size: clamp(2.2rem, 5vw, 3.6rem);
@@ -87,7 +99,9 @@
       margin: 0 0 12px;
     }
 
-    .hero p { font-size: 1.1rem; }
+    .hero p {
+      font-size: 1.1rem;
+    }
 
     .hero-icon {
       color: #b9f3e6;
@@ -107,9 +121,13 @@
       font-weight: bold;
     }
 
-    .button:hover { background: #117a65; }
+    .button:hover {
+      background: #117a65;
+    }
 
-    section { padding: 60px 7%; }
+    section {
+      padding: 60px 7%;
+    }
 
     section h2 {
       color: var(--azul);
@@ -156,9 +174,13 @@
     }
 
     .service-card li,
-    .benefit-list li { margin-bottom: 12px; }
+    .benefit-list li {
+      margin-bottom: 12px;
+    }
 
-    .benefits { background: var(--fondo); }
+    .benefits {
+      background: var(--fondo);
+    }
 
     .benefit-list {
       max-width: 900px;
@@ -184,7 +206,9 @@
       font-size: 2.2rem;
     }
 
-    .process-step h3 { color: var(--azul); }
+    .process-step h3 {
+      color: var(--azul);
+    }
 
     .contact-cta {
       text-align: center;
@@ -192,7 +216,9 @@
       background: var(--azul);
     }
 
-    .contact-cta h2 { color: white; }
+    .contact-cta h2 {
+      color: white;
+    }
 
     footer {
       padding: 20px;
@@ -202,17 +228,38 @@
     }
 
     @media (max-width: 700px) {
-      header { justify-content: center; }
-      nav { justify-content: center; }
-      .hero { flex-direction: column; text-align: center; }
-      .hero-icon { min-width: auto; }
+      header {
+        justify-content: center;
+        flex-direction: column;
+      }
+
+      nav {
+        justify-content: center;
+      }
+
+      .hero {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .hero-icon {
+        min-width: auto;
+      }
+
+      .logo img {
+        width: 155px;
+      }
     }
   </style>
 </head>
 
 <body>
   <header>
-    <a class="logo" href="index.html">EOSYSTECH</a>
+    <a class="logo" href="index.html" aria-label="EOSYSTECH, inicio">
+      <img
+        src="https://res.cloudinary.com/g9gao2qi/image/upload/v1798049331/LOGO.png"
+        alt="Logo de EOSYSTECH">
+    </a>
 
     <nav aria-label="Menú principal">
       <a href="index.html">Inicio</a>
