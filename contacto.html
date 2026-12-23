@@ -3,23 +3,38 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contacta a EOSYSTECH para solicitar una evaluación técnica.">
   <title>Contacto | EOSYSTECH</title>
+
   <link rel="stylesheet"
         href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 
   <style>
+    :root {
+      --azul: #123b5d;
+      --azul-oscuro: #0b2941;
+      --verde: #16a085;
+      --fondo: #f4f7f9;
+      --texto: #263746;
+    }
+
+    * { box-sizing: border-box; }
+
     body {
       margin: 0;
       font-family: Arial, sans-serif;
-      color: #263746;
+      color: var(--texto);
       line-height: 1.6;
     }
 
-    header, footer {
-      background: #123b5d;
+    header {
+      background: var(--azul-oscuro);
       color: white;
-      padding: 18px 7%;
-      text-align: center;
+      padding: 16px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 15px;
     }
 
     header a {
@@ -28,57 +43,120 @@
       font-weight: bold;
     }
 
+    nav { display: flex; gap: 18px; flex-wrap: wrap; }
+
     main {
-      min-height: 70vh;
+      min-height: 75vh;
       padding: 55px 7%;
       text-align: center;
     }
 
-    h1 { color: #123b5d; }
+    h1 { color: var(--azul); }
 
     .contact-card {
-      max-width: 600px;
-      margin: 28px auto;
-      padding: 28px;
-      background: #eaf3f9;
+      max-width: 720px;
+      margin: 30px auto;
+      padding: 30px;
+      background: var(--fondo);
       border-radius: 10px;
+      text-align: left;
     }
 
     .contact-card p { margin: 18px 0; }
 
     .contact-card i {
-      color: #16a085;
-      margin-right: 10px;
+      width: 28px;
+      color: var(--verde);
     }
 
     .contact-card a {
-      color: #123b5d;
+      color: var(--azul);
       font-weight: bold;
+    }
+
+    .note {
+      color: #687985;
+      font-size: 0.92rem;
+    }
+
+    .button {
+      display: inline-block;
+      margin-top: 14px;
+      padding: 12px 20px;
+      color: white;
+      background: var(--verde);
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: bold;
+    }
+
+    footer {
+      padding: 20px;
+      color: white;
+      background: var(--azul-oscuro);
+      text-align: center;
+    }
+
+    @media (max-width: 650px) {
+      header { flex-direction: column; }
+      nav { justify-content: center; }
     }
   </style>
 </head>
 
 <body>
   <header>
-    <a href="index.html">← Volver a EOSYSTECH</a>
+    <a href="index.html">EOSYSTECH</a>
+    <nav aria-label="Menú principal">
+      <a href="index.html">Inicio</a>
+      <a href="index.html#servicios">Servicios</a>
+      <a href="index.html#nosotros">Quiénes somos</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
   </header>
 
   <main>
-    <h1>Contacto</h1>
-    <p>Estamos disponibles para atender tus consultas y solicitudes técnicas.</p>
+    <h1>Contáctanos</h1>
+    <p>¿Tienes un equipo detenido o necesitas optimizar tu infraestructura tecnológica?</p>
+    <p>Solicita una evaluación técnica y conversemos sobre cómo podemos ayudarte.</p>
 
     <div class="contact-card">
       <p>
-        <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
-        <a href="https://wa.me/51966765970">WhatsApp: 966 765 970</a>
+        <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+        <strong>Ubicación:</strong> [Ciudad / Cobertura, ej. Huánuco y alrededores]
       </p>
+
+      <p>
+        <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+        <strong>Teléfono / WhatsApp:</strong>
+        <a href="https://wa.me/51966765970">[+51 966 765 970]</a>
+      </p>
+
       <p>
         <i class="fa-solid fa-envelope" aria-hidden="true"></i>
-        <a href="mailto:soporte.gob.pe@gmail.com">soporte.gob.pe@gmail.com</a>
+        <strong>Correo electrónico:</strong>
+        <a href="mailto:contacto@eosystech.com">[contacto@eosystech.com]</a>
       </p>
+
+      <p>
+        <i class="fa-solid fa-clock" aria-hidden="true"></i>
+        <strong>Horario de atención:</strong>
+        [Lunes a Viernes de 8:00 a.m. a 6:00 p.m. / Atención de emergencias]
+      </p>
+
+      <p class="note">
+        Reemplaza los datos entre corchetes con la información real de tu empresa.
+      </p>
+
+      <a class="button"
+         href="mailto:contacto@eosystech.com?subject=Solicitud%20de%20evaluaci%C3%B3n%20t%C3%A9cnica">
+        Enviar consulta por correo
+      </a>
     </div>
   </main>
 
-  <footer>© 2026 EOSYSTECH — Todos los derechos reservados.</footer>
+  <footer>
+    © 2026 EOSYSTECH — Todos los derechos reservados.
+  </footer>
 </body>
 </html>
